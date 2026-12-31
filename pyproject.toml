@@ -1,0 +1,60 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lnnqgp"
+version = "1.0.0"
+description = "Structure-preserving learning of relativistic kinetic collision operators: geometry transfer and completely monotone shear response"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+authors = [
+    { name = "Maaz Khan", email = "maaz.khan@research.iiit.ac.in" }
+]
+keywords = [
+    "kinetic-theory",
+    "boltzmann-equation",
+    "liquid-neural-networks",
+    "liquid-time-constant-networks",
+    "quark-gluon-plasma",
+    "relativistic-hydrodynamics",
+    "hydrodynamic-attractor",
+    "physics-informed-machine-learning",
+    "scientific-machine-learning",
+    "onsager-reciprocity",
+    "neural-ode",
+    "jax",
+    "qcd",
+]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+    "Topic :: Scientific/Engineering :: Physics",
+]
+dependencies = [
+    "numpy>=2.0",
+    "scipy>=1.13",
+    "matplotlib>=3.8",
+    "jax[cpu]>=0.4.30",
+    "optax>=0.2",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
+[tool.setuptools.packages.find]
+include = ["lnnqgp*"]
+
+[tool.setuptools.package-data]
+lnnqgp = ["*.npy"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

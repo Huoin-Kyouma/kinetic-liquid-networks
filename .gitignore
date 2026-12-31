@@ -1,0 +1,28 @@
+# Byte-compiled / cache / packaging
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+*.egg-info/
+build/
+dist/
+.eggs/
+.venv/
+venv/
+ENV/
+
+# OS / IDE files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Generated datasets, model checkpoints, logs, and manuscript build outputs
+# (Lightweight summary JSONs in results/ are tracked; regenerate full datasets via scripts/reproduce_all.sh)
+results/*.npz
+results/*.log
+results/network_response.json
+results/recovery_test.json
+results/runs*/
+results/figures/
+paper/

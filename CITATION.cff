@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+type: software
+message: "If you use this software, please cite this repository."
+title: "Kinetic Liquid Networks (lnnqgp)"
+authors:
+  - family-names: "Khan"
+    given-names: "Maaz"
+    affiliation: "Center for Computational Natural Sciences and Bioinformatics, International Institute of Information Technology, Hyderabad"
+version: 1.0.0
+date-released: 2026-12-31
+license: MIT
+repository-code: "https://github.com/Huoin-Kyouma/kinetic-liquid-networks"

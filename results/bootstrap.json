@@ -1,0 +1,434 @@
+[
+ {
+  "dir": "runs",
+  "model": "KLTC-phys-lin_n3",
+  "reference": "aHydro_n1",
+  "test": "test_gubser",
+  "rmse": 0.00030408232354276594,
+  "rmse_ci": [
+   0.00023935751362442204,
+   0.0003689815705072418
+  ],
+  "ratio": 5.319968399940435,
+  "ratio_ci": [
+   4.8293155293322805,
+   6.11921332002724
+  ]
+ },
+ {
+  "dir": "runs",
+  "model": "KLTC-phys-lin-fixcW_n3",
+  "reference": "aHydro_n1",
+  "test": "test_gubser",
+  "rmse": 0.0006473128904810972,
+  "rmse_ci": [
+   0.0005146894887289034,
+   0.0007708992558338321
+  ],
+  "ratio": 2.4991134519593166,
+  "ratio_ci": [
+   2.300536658784844,
+   2.832448401389088
+  ]
+ },
+ {
+  "dir": "runs",
+  "model": "KLTC-phys-lin-fixcW_n3",
+  "reference": "NODE-affine_n3",
+  "test": "test_gubser",
+  "rmse": 0.0006473128904810972,
+  "rmse_ci": [
+   0.0005177076871166332,
+   0.0007731978610465901
+  ],
+  "ratio": 41.61020717060997,
+  "ratio_ci": [
+   35.33183260190106,
+   51.24069429278241
+  ]
+ },
+ {
+  "dir": "runs_diff",
+  "model": "KLTC-phys-lin_n2",
+  "reference": "aHydro_n1",
+  "test": "test_gubser",
+  "rmse": 5.258033332665754e-05,
+  "rmse_ci": [
+   4.911043985492552e-05,
+   5.621878091179099e-05
+  ],
+  "ratio": 13.60798637415587,
+  "ratio_ci": [
+   12.70835982895909,
+   14.422772267190004
+  ]
+ },
+ {
+  "dir": "runs_diff",
+  "model": "KLTC-phys-lin-fixcW_n2",
+  "reference": "aHydro_n1",
+  "test": "test_gubser",
+  "rmse": 9.412136087289194e-05,
+  "rmse_ci": [
+   8.825292690815352e-05,
+   9.98932536026107e-05
+  ],
+  "ratio": 7.6020199115481075,
+  "ratio_ci": [
+   7.095094450220909,
+   8.104361345836985
+  ]
+ },
+ {
+  "dir": "runs_coupled",
+  "model": "KLTC-C-lin_n5",
+  "reference": "TOH_n1",
+  "test": "test_gubser",
+  "rmse": 0.0029463948722521817,
+  "rmse_ci": [
+   0.0027821443041342493,
+   0.0031050313997780963
+  ],
+  "ratio": 5.347554410141065,
+  "ratio_ci": [
+   5.119186235066691,
+   5.547908429208191
+  ]
+ },
+ {
+  "dir": "runs_coupled",
+  "model": "KLTC-C_n5",
+  "reference": "KLTC-C-lin_n5",
+  "test": "test_gubser",
+  "rmse": 0.0023413316349570256,
+  "rmse_ci": [
+   0.0021970041383729006,
+   0.002481643507885297
+  ],
+  "ratio": 1.2584269687648337,
+  "ratio_ci": [
+   1.2387642885380057,
+   1.281322324097816
+  ]
+ },
+ {
+  "dir": "runs_coupled",
+  "model": "KLTC-C-sym-fixcW_n3",
+  "reference": "TOH_n1",
+  "test": "test_gubser",
+  "rmse": 0.0031033740069581935,
+  "rmse_ci": [
+   0.00290541872700998,
+   0.0032908732414562024
+  ],
+  "ratio": 5.0770570539683675,
+  "ratio_ci": [
+   4.742163302125253,
+   5.376942036636295
+  ]
+ },
+ {
+  "dir": "runs_coupled",
+  "model": "KLTC-C-lin-fixcW_n3",
+  "reference": "DNMR_n1",
+  "test": "test_synthetic",
+  "rmse": 0.004644954547927229,
+  "rmse_ci": [
+   0.004056903771994566,
+   0.0053321093027720945
+  ],
+  "ratio": 5.424234118361453,
+  "ratio_ci": [
+   4.725592405902953,
+   6.2669803020027075
+  ]
+ },
+ {
+  "dir": "runs_llqcd",
+  "model": "KLTC-C-lin_n5",
+  "reference": "RSH_n3",
+  "test": "test_gubser",
+  "rmse": 0.004930774993655518,
+  "rmse_ci": [
+   0.004252552588191552,
+   0.0056341124557512355
+  ],
+  "ratio": 2.979268667264405,
+  "ratio_ci": [
+   2.6947434241274313,
+   3.2269954150000713
+  ]
+ },
+ {
+  "dir": "runs_llqcd",
+  "model": "KLTC-C-sym_n5",
+  "reference": "RSH_n3",
+  "test": "test_gubser",
+  "rmse": 0.004579166799216832,
+  "rmse_ci": [
+   0.003940055296887552,
+   0.005195691653093001
+  ],
+  "ratio": 3.208029776605027,
+  "ratio_ci": [
+   2.8368695485347275,
+   3.529486275516833
+  ]
+ },
+ {
+  "dir": "runs_llqcd",
+  "model": "KLTC-C-sym-fixcW_n5",
+  "reference": "RSH_n3",
+  "test": "test_gubser",
+  "rmse": 0.0026347220925233934,
+  "rmse_ci": [
+   0.002367338664979118,
+   0.0029261227610733217
+  ],
+  "ratio": 5.575579863096433,
+  "ratio_ci": [
+   4.923056141159358,
+   6.127734792007718
+  ]
+ },
+ {
+  "dir": "runs_llqcd",
+  "model": "KLTC-C-sym-fixcW_n5",
+  "reference": "KLTC-C-sym_n5",
+  "test": "test_gubser",
+  "rmse": 0.0026347220925233934,
+  "rmse_ci": [
+   0.002360989533275366,
+   0.002931280936821222
+  ],
+  "ratio": 1.7380075159392445,
+  "ratio_ci": [
+   1.6124993018159337,
+   1.849462512986039
+  ]
+ },
+ {
+  "dir": "runs_llqcd",
+  "model": "KLTC-C-sym-fixcW_n5",
+  "reference": "NODE-affine_n3",
+  "test": "test_gubser",
+  "rmse": 0.0026347220925233934,
+  "rmse_ci": [
+   0.0023624940797903797,
+   0.0029339190873887717
+  ],
+  "ratio": 11.263167708245284,
+  "ratio_ci": [
+   9.849180505484183,
+   12.70393512756614
+  ]
+ },
+ {
+  "dir": "runs_llqcd",
+  "model": "KLTC-MW-w2345-a3_n15",
+  "reference": "RSH_n3",
+  "test": "test_gubser",
+  "rmse": 0.002547422232747441,
+  "rmse_ci": [
+   0.0020654711083035737,
+   0.0030282493754403526
+  ],
+  "ratio": 5.766654328083329,
+  "ratio_ci": [
+   5.364983581738283,
+   6.235544231191575
+  ]
+ },
+ {
+  "dir": "runs_llqcd",
+  "model": "KLTC-MWGPCK-w2345-a3_n15",
+  "reference": "RSH_n3",
+  "test": "test_gubser",
+  "rmse": 0.005674934272190894,
+  "rmse_ci": [
+   0.005378123259682232,
+   0.0059825427490863845
+  ],
+  "ratio": 2.5885944645941055,
+  "ratio_ci": [
+   2.1243935490556467,
+   3.039015308266664
+  ]
+ },
+ {
+  "dir": "runs_llqcd",
+  "model": "KLTC-MWGPMK-w2345-a3_n15",
+  "reference": "RSH_n3",
+  "test": "test_gubser",
+  "rmse": 0.0058461304782637885,
+  "rmse_ci": [
+   0.005517555169317135,
+   0.006146726651438255
+  ],
+  "ratio": 2.5127908962256797,
+  "ratio_ci": [
+   2.0048232067458924,
+   3.0262773392410693
+  ]
+ },
+ {
+  "dir": "runs_llqcd",
+  "model": "KLTC-C-sym_n5",
+  "reference": "KLTC-C-lin_n5",
+  "test": "test_gubser",
+  "rmse": 0.004579166799216832,
+  "rmse_ci": [
+   0.003918110115207498,
+   0.005190039413699033
+  ],
+  "ratio": 1.0767843168540665,
+  "ratio_ci": [
+   1.0430023965195274,
+   1.1121303902300261
+  ]
+ },
+ {
+  "dir": "runs_llqcd",
+  "model": "KLTC-C-lin_n5",
+  "reference": "DNMR_n1",
+  "test": "test_synthetic",
+  "rmse": 0.014158493038882737,
+  "rmse_ci": [
+   0.010850554793593628,
+   0.01730209488957867
+  ],
+  "ratio": 1.310795621990756,
+  "ratio_ci": [
+   1.134450007693167,
+   1.5779075836448253
+  ]
+ },
+ {
+  "dir": "runs_llqcd",
+  "model": "KLTC-C-sym_n5",
+  "reference": "DNMR_n1",
+  "test": "test_synthetic",
+  "rmse": 0.011862929883367348,
+  "rmse_ci": [
+   0.00956707450714231,
+   0.014217191190338865
+  ],
+  "ratio": 1.564444102074222,
+  "ratio_ci": [
+   1.3817178425872092,
+   1.7992155944578605
+  ]
+ },
+ {
+  "dir": "runs_llqcd",
+  "model": "KLTC-C-sym-fixcW_n5",
+  "reference": "DNMR_n1",
+  "test": "test_synthetic",
+  "rmse": 0.007969426261179254,
+  "rmse_ci": [
+   0.0059246220428629225,
+   0.009914105766616539
+  ],
+  "ratio": 2.3287612032698433,
+  "ratio_ci": [
+   1.9181550748913463,
+   2.978865991001012
+  ]
+ },
+ {
+  "dir": "runs_llqcd",
+  "model": "KLTC-C-sym-fixcW_n5",
+  "reference": "KLTC-C-sym_n5",
+  "test": "test_synthetic",
+  "rmse": 0.007969426261179254,
+  "rmse_ci": [
+   0.00591047048926127,
+   0.009782143599661593
+  ],
+  "ratio": 1.4885550721705234,
+  "ratio_ci": [
+   1.2988851498066045,
+   1.7614251046129046
+  ]
+ },
+ {
+  "dir": "runs_llqcd",
+  "model": "KLTC-MW-w2345-a3_n15",
+  "reference": "DNMR_n1",
+  "test": "test_synthetic",
+  "rmse": 0.009841389834877971,
+  "rmse_ci": [
+   0.006944973204023739,
+   0.012583820080787301
+  ],
+  "ratio": 1.8857997702297307,
+  "ratio_ci": [
+   1.5654794191778911,
+   2.464776732584133
+  ]
+ },
+ {
+  "dir": "runs_llqcd_chem0.5",
+  "model": "KLTC-C-sym-fixcW_n5",
+  "reference": "RSH_n3",
+  "test": "test_gubser",
+  "rmse": 0.003312390087573263,
+  "rmse_ci": [
+   0.002930881080284269,
+   0.00368451849850926
+  ],
+  "ratio": 3.394246882383226,
+  "ratio_ci": [
+   3.0458213242794505,
+   3.699275090206117
+  ]
+ },
+ {
+  "dir": "runs_llqcd_chem0.5",
+  "model": "KLTC-C-sym-fixcW_n5",
+  "reference": "DNMR_n1",
+  "test": "test_synthetic",
+  "rmse": 0.008042523642670031,
+  "rmse_ci": [
+   0.006755501828749791,
+   0.009326980525581844
+  ],
+  "ratio": 2.0824939682543797,
+  "ratio_ci": [
+   1.8296907889587335,
+   2.3980143577915305
+  ]
+ },
+ {
+  "dir": "runs_llqcd_chem2",
+  "model": "KLTC-C-sym-fixcW_n5",
+  "reference": "RSH_n3",
+  "test": "test_gubser",
+  "rmse": 0.002700006577495723,
+  "rmse_ci": [
+   0.002540856912641539,
+   0.002863921554278614
+  ],
+  "ratio": 6.635329924335197,
+  "ratio_ci": [
+   5.4129972154205195,
+   7.776758852423193
+  ]
+ },
+ {
+  "dir": "runs_llqcd_chem2",
+  "model": "KLTC-C-sym-fixcW_n5",
+  "reference": "DNMR_n1",
+  "test": "test_synthetic",
+  "rmse": 0.008012903937460826,
+  "rmse_ci": [
+   0.0058398890579559265,
+   0.01017110361978202
+  ],
+  "ratio": 2.58579544073845,
+  "ratio_ci": [
+   2.1771535788511622,
+   3.2785507659497024
+  ]
+ }
+]
